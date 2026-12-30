@@ -1,0 +1,6 @@
+https://github.com/shuntilettuce/Japanese-IME-for-HarmonyOS-next
+commit 489b491
+
+desktop/core and entry/src/main/cpp, unmodified, without the files this port
+does not build. MIT (LICENSE). desktop/core/pos_classes.h is generated from the
+id.def of Mozc (BSD-3-Clause, see ../data/LICENSE.txt).

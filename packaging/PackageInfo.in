@@ -1,0 +1,28 @@
+name			shunti_ime
+version			@VERSION@
+architecture	@ARCH@
+summary			"Japanese input method with neural kana-kanji conversion"
+description		"shunti IME converts kana to kanji on this computer with a small neural model (shuntelligence S9) and the clean dictionary of shunti IME. It is an input_server method; its modes and settings are in the Deskbar."
+packager		"wainohito"
+vendor			"RenkuOS contributors"
+copyrights {
+	"2026 shuntilettuce"
+	"2010-2018 Google Inc."
+	"2000-2003 Nara Institute of Science and Technology"
+	"2026 RenkuOS contributors"
+}
+licenses {
+	"MIT"
+	"BSD (3-clause)"
+	"shunti IME data"
+}
+urls {
+	"https://github.com/shuntilettuce/Japanese-IME-for-HarmonyOS-next"
+}
+provides {
+	shunti_ime = 0.1.0
+	addon:shunti_ime = 0.1.0
+}
+requires {
+	@REQUIRES@
+}
